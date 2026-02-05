@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Mayur Patil - AI/ML Engineer | 30+ Projects in Computer Vision, NLP & Financial ML</title>
+    <meta name="description" content="Self-taught AI/ML Engineer with 30+ production-ready projects. Specializing in Computer Vision, NLP, and Financial Machine Learning. Available for hire.">
+    <meta name="keywords" content="AI Engineer, Machine Learning, Data Scientist, Python Developer, Computer Vision, NLP, Financial ML, Mayur Patil">
+    <meta name="author" content="Mayur Patil">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mayurpatil.dev/">
+    <meta property="og:title" content="Mayur Patil - AI/ML Engineer | 30+ Projects">
+    <meta property="og:description" content="Self-taught AI/ML Engineer specializing in Computer Vision, NLP, and Financial Machine Learning. Building intelligent systems that solve real problems.">
+    <meta property="og:image" content="./assets/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mayur Patil - AI/ML Engineer">
+    <meta name="twitter:description" content="Self-taught AI/ML Engineer with 30+ production-ready projects">
+    <meta name="twitter:image" content="./assets/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/favicon.png">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+    
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mayur Patil",
+      "jobTitle": "AI/ML Engineer",
+      "url": "https://mayurpatil.dev",
+      "sameAs": [
+        "https://github.com/mayurpatil10001",
+        "https://www.linkedin.com/in/mayur-patil-4b2354320"
+      ],
+      "description": "Self-taught AI/ML Engineer with 30+ production-ready projects across Computer Vision, NLP, and Financial Machine Learning"
+    }
+    </script>
+</head>
+<body>
+    <!-- ========================================
+         NAVIGATION
+         ======================================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Mayur Patil</a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#resume" class="btn btn-primary btn-sm">Download Resume</a></li>
+            </ul>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         HERO SECTION
+         ======================================== -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-avatar">
+                    <img src="./assets/avatar.jpg" alt="Mayur Patil - AI/ML Engineer">
+                </div>
+                
+                <h1 class="hero-title">Mayur Patil</h1>
+                
+                <div class="hero-subtitle">
+                    <span id="typingText"></span>
+                    <span class="typing-cursor"></span>
+                </div>
+                
+                <p class="hero-description">
+                    I build production-ready AI systems that drive business impact—<br>
+                    from predicting market trends to recognizing patterns in sports and agriculture.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon">💼</div>
+                        <div class="stat-text"><strong><span class="counter" data-target="30">0</span>+</strong> Projects Across Multiple Domains</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">🚀</div>
+                        <div class="stat-text">Specialized in: <strong>Financial ML • Computer Vision • NLP</strong></div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">⚡</div>
+                        <div class="stat-text"><strong>Fast Learner • Business-Focused • Production-Ready Code</strong></div>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <a href="./assets/Mayur_Patil_Resume.pdf" download class="btn btn-primary">
+                        <span class="btn-icon">📄</span> Download Resume
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://github.com/mayurpatil10001" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mayur-patil-4b2354320" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:mayurpatil@example.com" class="social-link" aria-label="Email">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         WHY HIRE ME SECTION
+         ======================================== -->
+    <section class="section" id="why-hire-me">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Sets Me Apart</h2>
+            </div>
+            
+            <div class="value-grid">
+                <div class="card value-card fade-in">
+                    <div class="value-icon">🎯</div>
+                    <h3 class="value-title">Problem-Solver Across Industries</h3>
+                    <p class="value-description">
+                        While most AI engineers specialize in one domain, I've successfully delivered projects in:
+                    </p>
+                    <ul class="value-list">
+                        <li>💰 Finance: Stock prediction & crypto sentiment analysis</li>
+                        <li>🏃 Sports: Real-time player identification systems</li>
+                        <li>🌱 Agriculture: Fruit & vegetable recognition</li>
+                        <li>💬 NLP: Conversational AI and chatbots</li>
+                    </ul>
+                    <p class="value-description">
+                        This cross-domain expertise means I can quickly adapt to your specific industry challenges.
+                    </p>
+                </div>
+                
+                <div class="card value-card fade-in">
+                    <div class="value-icon">🚀</div>
+                    <h3 class="value-title">Self-Taught = Self-Starter</h3>
+                    <p class="value-description">
+                        Built 30+ projects independently—from concept to deployment. I don't wait for training; I figure it out. Your team gets someone who:
+                    </p>
+                    <ul class="value-list">
+                        <li>Learns new technologies rapidly</li>
+                        <li>Takes ownership of problems end-to-end</li>
+                        <li>Ships working code, not just prototypes</li>
+                    </ul>
+                </div>
+                
+                <div class="card value-card fade-in">
+                    <div class="value-icon">📈</div>
+                    <h3 class="value-title">Business Impact Over Academic Perfection</h3>
+                    <p class="value-description">
+                        I focus on solutions that matter:
+                    </p>
+                    <ul class="value-list">
+                        <li>Stock models that inform trading decisions</li>
+                        <li>Recognition systems that automate workflows</li>
+                        <li>Chatbots that improve user experience</li>
+                    </ul>
+                    <p class="value-description">
+                        Every project solves a real problem, not just an interesting technical challenge.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TECHNICAL SKILLS SECTION
+         ======================================== -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Arsenal</h2>
+                <p class="section-subtitle">Comprehensive skill set across AI/ML specializations and modern technologies</p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-category card fade-in">
+                    <h3 class="skill-category-title">
+                        <span class="skill-category-icon">🤖</span>
+                        Computer Vision
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Object Detection</span>
+                        <span class="skill-tag">Image Classification</span>
+                        <span class="skill-tag">Re-identification Systems</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">CNN Architectures</span>
+                        <span class="skill-tag">Transfer Learning</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category card fade-in">
+                    <h3 class="skill-category-title">
+                        <span class="skill-category-icon">💬</span>
+                        Natural Language Processing
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Sentiment Analysis</span>
+                        <span class="skill-tag">Conversational AI</span>
+                        <span class="skill-tag">Text Processing</span>
+                        <span class="skill-tag">NLP Libraries</span>
+                        <span class="skill-tag">Chatbot Development</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category card fade-in">
+                    <h3 class="skill-category-title">
+                        <span class="skill-category-icon">📈</span>
+                        Financial Machine Learning
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Time Series Forecasting</span>
+                        <span class="skill-tag">Predictive Modeling</span>
+                        <span class="skill-tag">Trading Algorithms</span>
+                        <span class="skill-tag">Market Analysis</span>
+                        <span class="skill-tag">Risk Assessment</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category card fade-in">
+                    <h3 class="skill-category-title">
+                        <span class="skill-category-icon">🐍</span>
+                        Programming & Frameworks
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python (Expert)</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Keras</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category card fade-in">
+                    <h3 class="skill-category-title">
+                        <span class="skill-category-icon">📊</span>
+                        Data Science & Analytics
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Matplotlib</span>
+                        <span class="skill-tag">Seaborn</span>
+                        <span class="skill-tag">Data Visualization</span>
+                        <span class="skill-tag">Statistical Analysis</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category card fade-in">
+                    <h3 class="skill-category-title">
+                        <span class="skill-category-icon">🛠️</span>
+                        Tools & Technologies
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Jupyter Notebooks</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Web Scraping</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-header" style="margin-top: 3rem;">
+                <h3 class="section-subtitle" style="font-size: 1.5rem; color: var(--accent-cyan);">
+                    Cross-Domain Experience: Finance & Trading | Sports Analytics | Agriculture Tech | Automation
+                </h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FEATURED PROJECTS SECTION
+         ======================================== -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Real Problems, Real Solutions</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Stock Price Prediction -->
+                <div class="card project-card fade-in">
+                    <div class="project-thumbnail">
+                        <img src="./assets/project-stock.jpg" alt="Stock Price Prediction Model">
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Financial ML</span>
+                        <span class="project-tag">Time Series</span>
+                        <span class="project-tag">Predictive Analytics</span>
+                    </div>
+                    <h3 class="project-title">Stock Price Prediction Model</h3>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">The Business Problem:</h4>
+                        <p class="project-section-content">
+                            Financial traders need reliable market forecasting to make informed decisions, but manual analysis is time-consuming and error-prone.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">My Solution:</h4>
+                        <p class="project-section-content">
+                            Built a machine learning system that analyzes historical stock data and predicts price movements using time series analysis and regression models.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">Key Results:</h4>
+                        <ul class="project-results">
+                            <li>Automated analysis of thousands of data points in seconds</li>
+                            <li>Provides data-driven insights for trading strategies</li>
+                            <li>Scalable architecture for multiple stock tickers</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-tech">
+                        <strong>Tech Stack:</strong> Python, Scikit-learn, Pandas, Time Series Analysis, Data Visualization
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://github.com/mayurpatil10001" target="_blank" class="project-link">View on GitHub</a>
+                        <a href="#contact" class="project-link">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Bitcoin Market Mood Analysis -->
+                <div class="card project-card fade-in">
+                    <div class="project-thumbnail">
+                        <img src="./assets/project-bitcoin.jpg" alt="Bitcoin Market Mood Analysis">
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">NLP</span>
+                        <span class="project-tag">Sentiment Analysis</span>
+                        <span class="project-tag">Crypto</span>
+                    </div>
+                    <h3 class="project-title">Bitcoin Market Mood Analysis</h3>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">The Business Problem:</h4>
+                        <p class="project-section-content">
+                            Cryptocurrency markets are highly volatile and driven by sentiment. Traders need real-time insights into market mood to time their trades.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">My Solution:</h4>
+                        <p class="project-section-content">
+                            Developed an NLP-powered sentiment analysis system that processes social media, news, and forums to gauge Bitcoin market sentiment in real-time.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">Key Results:</h4>
+                        <ul class="project-results">
+                            <li>Real-time sentiment scoring from multiple data sources</li>
+                            <li>Visual dashboard showing mood trends over time</li>
+                            <li>Helps traders make informed entry/exit decisions</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-tech">
+                        <strong>Tech Stack:</strong> Python, NLP, Sentiment Analysis, Web Scraping, Data Visualization
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://github.com/mayurpatil10001" target="_blank" class="project-link">View on GitHub</a>
+                        <a href="#contact" class="project-link">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Project 3: Player Re-Identification System -->
+                <div class="card project-card fade-in">
+                    <div class="project-thumbnail">
+                        <img src="./assets/project-sports.jpg" alt="Player Re-Identification System">
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Computer Vision</span>
+                        <span class="project-tag">Object Detection</span>
+                        <span class="project-tag">Sports Analytics</span>
+                    </div>
+                    <h3 class="project-title">Player Re-Identification System</h3>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">The Business Problem:</h4>
+                        <p class="project-section-content">
+                            Sports analytics teams struggle to track individual players across multiple camera angles and game footage for performance analysis.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">My Solution:</h4>
+                        <p class="project-section-content">
+                            Created a computer vision system using deep learning that accurately identifies and tracks players across video frames, enabling automated performance analytics.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">Key Results:</h4>
+                        <ul class="project-results">
+                            <li>Automated player tracking saves hours of manual video analysis</li>
+                            <li>Enables coaches to generate performance metrics automatically</li>
+                            <li>Scalable to multiple sports and camera setups</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-tech">
+                        <strong>Tech Stack:</strong> Python, Computer Vision, Deep Learning, OpenCV, CNN
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://github.com/mayurpatil10001" target="_blank" class="project-link">View on GitHub</a>
+                        <a href="#contact" class="project-link">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Project 4: Fruit & Vegetable Recognition -->
+                <div class="card project-card fade-in">
+                    <div class="project-thumbnail">
+                        <img src="./assets/project-agriculture.jpg" alt="Fruit & Vegetable Recognition Model">
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Computer Vision</span>
+                        <span class="project-tag">CNN</span>
+                        <span class="project-tag">Agriculture Tech</span>
+                    </div>
+                    <h3 class="project-title">Fruit & Vegetable Recognition Model</h3>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">The Business Problem:</h4>
+                        <p class="project-section-content">
+                            Agricultural supply chains need automated quality control and inventory management, but manual sorting is expensive and inconsistent.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">My Solution:</h4>
+                        <p class="project-section-content">
+                            Built a CNN-based image recognition system that accurately classifies fruits and vegetables, enabling automated sorting and quality assessment.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">Key Results:</h4>
+                        <ul class="project-results">
+                            <li>High classification accuracy across multiple produce categories</li>
+                            <li>Can be deployed on edge devices for real-time sorting</li>
+                            <li>Reduces manual inspection labor costs</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-tech">
+                        <strong>Tech Stack:</strong> Python, TensorFlow/PyTorch, CNN, Image Processing, Transfer Learning
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://github.com/mayurpatil10001" target="_blank" class="project-link">View on GitHub</a>
+                        <a href="#contact" class="project-link">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Project 5: CLI-Chatbot -->
+                <div class="card project-card fade-in">
+                    <div class="project-thumbnail">
+                        <img src="./assets/project-chatbot.jpg" alt="CLI-Chatbot">
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">NLP</span>
+                        <span class="project-tag">Conversational AI</span>
+                        <span class="project-tag">Command Line</span>
+                    </div>
+                    <h3 class="project-title">CLI-Chatbot</h3>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">The Business Problem:</h4>
+                        <p class="project-section-content">
+                            Users need efficient ways to interact with systems through natural language interfaces.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">My Solution:</h4>
+                        <p class="project-section-content">
+                            Developed a command-line chatbot using NLP that understands user queries and provides intelligent responses.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">Key Results:</h4>
+                        <ul class="project-results">
+                            <li>Natural language understanding in terminal environment</li>
+                            <li>Extensible architecture for custom commands</li>
+                            <li>Demonstrates NLP and conversational AI capabilities</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-tech">
+                        <strong>Tech Stack:</strong> Python, NLP, Natural Language Processing
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://github.com/mayurpatil10001" target="_blank" class="project-link">View on GitHub</a>
+                        <a href="#contact" class="project-link">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Project 6: Book Publication Workflow -->
+                <div class="card project-card fade-in">
+                    <div class="project-thumbnail">
+                        <img src="./assets/project-automation.jpg" alt="Book Publication Workflow">
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Automation</span>
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Process Optimization</span>
+                    </div>
+                    <h3 class="project-title">Book Publication Workflow</h3>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">The Business Problem:</h4>
+                        <p class="project-section-content">
+                            Manual publication processes are time-consuming and prone to errors.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">My Solution:</h4>
+                        <p class="project-section-content">
+                            Built an automated workflow system that streamlines the book publication process from submission to final output.
+                        </p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="project-section-title">Key Results:</h4>
+                        <ul class="project-results">
+                            <li>Automated repetitive manual tasks</li>
+                            <li>Reduced processing time significantly</li>
+                            <li>Scalable for high-volume operations</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-tech">
+                        <strong>Tech Stack:</strong> Python, Automation, Process Optimization
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://github.com/mayurpatil10001" target="_blank" class="project-link">View on GitHub</a>
+                        <a href="#contact" class="project-link">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all-projects">
+                <a href="https://github.com/mayurpatil10001" target="_blank" class="btn btn-primary btn-lg">
+                    View All 30+ Projects on GitHub →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         ABOUT ME SECTION
+         ======================================== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image fade-in">
+                    <img src="./assets/about-photo.jpg" alt="Mayur Patil - Professional Photo">
+                </div>
+                
+                <div class="about-text fade-in">
+                    <h3>From Curiosity to 30+ AI Projects</h3>
+                    
+                    <p>
+                        I'm a self-taught AI/ML Engineer who believes in learning by building. What started as curiosity about machine learning quickly evolved into a portfolio of 30+ production-ready projects across multiple industries.
+                    </p>
+                    
+                    <p>
+                        My approach is simple: find real-world problems, build practical solutions, and focus on business impact. Whether it's predicting stock prices, tracking athletes in real-time, or automating agricultural workflows, I thrive on challenges that require both technical depth and creative problem-solving.
+                    </p>
+                    
+                    <p>
+                        I specialize in Computer Vision, NLP, and Financial Machine Learning—but my real strength is adapting quickly to new domains. I'm excited to bring this versatility and drive to a team that values innovation and practical AI applications.
+                    </p>
+                    
+                    <ul class="quick-facts">
+                        <li>Self-taught developer with proven project velocity</li>
+                        <li>30+ projects across finance, sports, agriculture, and NLP</li>
+                        <li>Production-ready code, not just academic exercises</li>
+                        <li>Available for immediate start</li>
+                        <li>Open to: Remote | Hybrid | On-site</li>
+                    </ul>
+                    
+                    <div class="social-links" style="justify-content: flex-start; margin-top: 2rem;">
+                        <a href="https://github.com/mayurpatil10001" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mayur-patil-4b2354320" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:mayurpatil@example.com" class="social-link" aria-label="Email">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         LEARNING JOURNEY TIMELINE
+         ======================================== -->
+    <section class="section" id="journey">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Fast Learner in Action</h2>
+                <p class="section-subtitle">My self-taught journey from curiosity to 30+ production projects</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content fade-in">
+                        <div class="timeline-title">📍 Started AI/ML Journey</div>
+                        <p>Discovered passion for artificial intelligence and machine learning</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content fade-in">
+                        <div class="timeline-title">📈 Months 1-2: Python & ML Fundamentals</div>
+                        <p>Mastered Python programming and core machine learning concepts</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content fade-in">
+                        <div class="timeline-title">📈 Months 3-4: Computer Vision Projects</div>
+                        <p>Built image recognition and object detection systems</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content fade-in">
+                        <div class="timeline-title">📈 Months 5-6: NLP & Financial ML</div>
+                        <p>Expanded into natural language processing and financial modeling</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content fade-in">
+                        <div class="timeline-title">📈 Months 7+: 30+ Projects Across Multiple Domains</div>
+                        <p>Delivered production-ready solutions across finance, sports, agriculture, and more</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-stats">
+                <div class="timeline-stat card fade-in">
+                    <span class="timeline-stat-number counter" data-target="30">0</span>
+                    <span class="timeline-stat-label">Projects Built</span>
+                </div>
+                <div class="timeline-stat card fade-in">
+                    <span class="timeline-stat-number counter" data-target="6">0</span>
+                    <span class="timeline-stat-label">Domains Mastered</span>
+                </div>
+                <div class="timeline-stat card fade-in">
+                    <span class="timeline-stat-number counter" data-target="10">0</span>
+                    <span class="timeline-stat-label">Technologies Learned</span>
+                </div>
+                <div class="timeline-stat card fade-in">
+                    <span class="timeline-stat-number">100%</span>
+                    <span class="timeline-stat-label">Self-Taught</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         GITHUB ACTIVITY SECTION
+         ======================================== -->
+    <section class="section" id="github">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Consistent Builder</h2>
+                <p class="section-subtitle">Active development and continuous learning</p>
+            </div>
+            
+            <div class="github-content">
+                <div class="github-stats">
+                    <div class="card github-stat-card fade-in">
+                        <div class="github-stat-number counter" data-target="30">0</div>
+                        <div class="github-stat-label">Public Repositories</div>
+                    </div>
+                    <div class="card github-stat-card fade-in">
+                        <div class="github-stat-number counter" data-target="500">0</div>
+                        <div class="github-stat-label">Total Commits</div>
+                    </div>
+                    <div class="card github-stat-card fade-in">
+                        <div class="github-stat-number counter" data-target="1000">0</div>
+                        <div class="github-stat-label">Contributions</div>
+                    </div>
+                </div>
+                
+                <div class="github-link-btn">
+                    <a href="https://github.com/mayurpatil10001" target="_blank" class="btn btn-primary btn-lg">
+                        Explore All Repositories on GitHub →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         RESUME DOWNLOAD SECTION
+         ======================================== -->
+    <section class="resume-section" id="resume">
+        <div class="container">
+            <div class="resume-content">
+                <h2>Ready to Discuss Opportunities?</h2>
+                <p>Download my resume to see detailed project descriptions, technical skills, and how I can contribute to your team.</p>
+                
+                <a href="./assets/Mayur_Patil_Resume.pdf" download class="resume-download-btn" id="resumeDownload">
+                    📄 Download Resume (PDF)
+                </a>
+                
+                <p class="resume-meta">ATS-optimized | Updated February 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CONTACT SECTION
+         ======================================== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">I'm available for new opportunities and collaborations</p>
+            </div>
+            
+            <div class="contact-content">
+                <form class="contact-form card fade-in" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name *</label>
+                        <input type="text" id="name" name="name" class="form-input" required placeholder="John Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email *</label>
+                        <input type="email" id="email" name="email" class="form-input" required placeholder="john@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company" class="form-label">Company</label>
+                        <input type="text" id="company" name="company" class="form-input" placeholder="Your Company">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message *</label>
+                        <textarea id="message" name="message" class="form-textarea" required placeholder="Tell me about the opportunity..."></textarea>
+                    </div>
+                    
+                    <div class="form-checkbox-group">
+                        <input type="checkbox" id="hiring" name="hiring" class="form-checkbox">
+                        <label for="hiring">I'm hiring for an AI/ML role</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                    
+                    <div id="formMessage" style="margin-top: 1rem; display: none;"></div>
+                </form>
+                
+                <div class="contact-info fade-in">
+                    <div class="contact-info-card card">
+                        <h3>Response Time</h3>
+                        <p>I'll respond within 24 hours</p>
+                    </div>
+                    
+                    <div class="contact-info-card card">
+                        <h3>Direct Contact</h3>
+                        <div class="contact-links">
+                            <a href="mailto:mayurpatil@example.com" class="contact-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/>
+                                </svg>
+                                mayurpatil@example.com
+                            </a>
+                            <a href="https://www.linkedin.com/in/mayur-patil-4b2354320" target="_blank" class="contact-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                                LinkedIn Profile
+                            </a>
+                            <a href="https://github.com/mayurpatil10001" target="_blank" class="contact-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                GitHub Profile
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card card">
+                        <h3>Availability</h3>
+                        <ul class="availability-list">
+                            <li>Available for immediate start</li>
+                            <li>Open to: Remote | Hybrid | On-site</li>
+                            <li>Location: India</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Mayur Patil</h4>
+                    <p>AI/ML Engineer</p>
+                    <p style="font-style: italic; color: var(--text-muted);">
+                        "Building intelligent systems that solve real problems"
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#about">About</a>
+                    <a href="#resume">Resume</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Featured Projects</h4>
+                    <a href="https://github.com/mayurpatil10001" target="_blank">Stock Prediction</a>
+                    <a href="https://github.com/mayurpatil10001" target="_blank">Bitcoin Analysis</a>
+                    <a href="https://github.com/mayurpatil10001" target="_blank">Player Tracking</a>
+                    <a href="https://github.com/mayurpatil10001" target="_blank">More Projects →</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <a href="https://github.com/mayurpatil10001" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/mayur-patil-4b2354320" target="_blank">LinkedIn</a>
+                    <a href="mailto:mayurpatil@example.com">Email</a>
+                    <a href="./assets/Mayur_Patil_Resume.pdf" download>Resume Download</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mayur Patil | Built with passion and code</p>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem; color: var(--text-muted);">
+                    Designed to impress recruiters, optimized for results
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         FLOATING ELEMENTS
+         ======================================== -->
+    <a href="./assets/Mayur_Patil_Resume.pdf" download class="floating-resume-btn" id="floatingResume">
+        📄 Resume
+    </a>
+    
+    <div class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+        </svg>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
